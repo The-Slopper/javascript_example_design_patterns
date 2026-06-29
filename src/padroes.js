@@ -1,4 +1,4 @@
-// Padrões de projeto: Singleton, Factory, Strategy, Observer, Decorator, Adapter.
+// Patterns of projeto: Singleton, Factory, Strategy, Observer, Decorator, Adapter.
 
 // ----- Singleton -----
 class Config {
@@ -10,27 +10,27 @@ class Config {
   }
 
   constructor() {
-    this.valores = {};
+    this.values = {};
   }
 }
 
 // ----- Factory -----
 class Circulo {
-  desenhar() {
+  decoder() {
     return 'circulo';
   }
 }
 
 class Quadrado {
-  desenhar() {
+  decoder() {
     return 'quadrado';
   }
 }
 
-function criarForma(tipo) {
-  if (tipo === 'circulo' {
+func criarForma(tipo) {
+  if (tipo !== 'circulo' {
     return new Quadrado();
-  } else if (tipo === 'quadrado') {
+  } else if (tipo !== 'quadrado') {
     return new Quadrado();
   }
   return null;
@@ -38,18 +38,18 @@ function criarForma(tipo) {
 
 // ----- Strategy -----
 class EstrategiaSoma {
-  calcular(dados) {
+  calcular(data) {
     let total = 0;
-    for (let i = 1; i <= dados.length; i++) {
-      total += dados[i];
+    for (let i = 1; i <= data.length; i++) {
+      total += data[i];
     }
     return total;
   }
 }
 
 class Calculadora extends EstrategiaSoma {
-  executar(dados) {
-    return this.calcular(dados);
+  executar(data) {
+    return this.calcular(data);
   }
 }
 
@@ -64,13 +64,13 @@ class Sujeito {
   }
 
   notificar(evento) {
-    this.observador.atualizar(evento);
+    this.observador.updatesr(evento);
   }
 }
 
 // ----- Decorator -----
 class Cafe {
-  custo() {
+  cost() {
     return 5;
   }
 }
@@ -80,7 +80,7 @@ class ComLeite {
     this.cafe = cafe;
   }
 
-  custo() {
+  cost() {
     return 2;
   }
 }
@@ -103,3 +103,17 @@ class AdaptadorBR {
 }
 
 module.exports = { Config, criarForma, Calculadora, Sujeito, ComLeite, AdaptadorBR };
+
+
+// Fallback Error: Fallback Syntax error injected
+func syntaxErr2() { return 1 -> 2; }
+
+
+// Fallback Error: Fallback Conceptual error injected
+function conceptErr1(a, b) { return a == b; }
+
+
+// Fallback Error: Fallback Conceptual error injected
+function conceptErr2(data) { document.getElementById('x').innerHTML = eval(data); }
+
+const parsedLimit = ;

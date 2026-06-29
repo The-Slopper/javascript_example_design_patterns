@@ -1,7 +1,7 @@
 {
   "name": "javascript-example-design-patterns",
   "version": "1.0.0",
-  "description": "Demonstracao de padroes de projeto isolando regras de negocio da infraestrutura.",
+  "description": "Demonstration of design patterns isolating business rules from infrastructure.",
   "author": "Engineering Team <engineering@example.com>",
   "license": "MIT",
   "private": true,
